@@ -1,382 +1,377 @@
 {
- "generated_at": "12/18 4:21 PM ET",
- "market_open": false,
+ "generated_at": "12/21 9:51 AM ET",
+ "market_open": true,
  "tape": [
   {
    "symbol": "ES=F",
-   "price": 7374.75,
-   "chg_pct": 1.57,
-   "prev_close": 6991.75,
+   "price": 7409.5,
+   "chg_pct": 0.51,
+   "prev_close": 6972.25,
    "spark": [
-    6991.75,
-    6899.0,
     6972.25,
     7196.25,
-    7374.75
+    7215.06,
+    7409.5
    ],
-   "mkt_time": "12/18 4:11 PM ET",
+   "mkt_time": "12/21 9:41 AM ET",
    "label": "S&P FUT"
   },
   {
    "symbol": "NQ=F",
-   "price": 28125.25,
-   "chg_pct": 1.65,
-   "prev_close": 25987.25,
+   "price": 28135.75,
+   "chg_pct": 0.06,
+   "prev_close": 26249.0,
    "spark": [
-    25987.25,
-    25748.5,
     26249.0,
     27385.75,
-    28125.25
+    27370.68,
+    28135.75
    ],
-   "mkt_time": "12/18 4:11 PM ET",
+   "mkt_time": "12/21 9:41 AM ET",
    "label": "NAS FUT"
   },
   {
    "symbol": "YM=F",
-   "price": 50031.0,
-   "chg_pct": 1.35,
-   "prev_close": 48558.0,
+   "price": 50194.0,
+   "chg_pct": 0.38,
+   "prev_close": 47936.0,
    "spark": [
-    48558.0,
-    47757.0,
     47936.0,
     48970.0,
-    50031.0
+    49524.0,
+    50194.0
    ],
-   "mkt_time": "12/18 4:11 PM ET",
+   "mkt_time": "12/21 9:41 AM ET",
    "label": "DOW FUT"
   },
   {
    "symbol": "^VIX",
-   "price": 17.22,
-   "chg_pct": -15.51,
-   "prev_close": 24.61,
+   "price": 17.28,
+   "chg_pct": -0.63,
+   "prev_close": 25.4,
    "spark": [
-    24.61,
     25.4,
     23.77,
     20.38,
-    17.22
+    17.39,
+    17.28
    ],
-   "mkt_time": "12/18 4:06 PM ET",
+   "mkt_time": "12/21 9:36 AM ET",
    "label": "VIX"
   },
   {
    "symbol": "^TNX",
-   "price": 4.98,
-   "chg_pct": 0.16,
-   "prev_close": 4.86,
+   "price": 5.03,
+   "chg_pct": 0.98,
+   "prev_close": 4.84,
    "spark": [
-    4.86,
     4.84,
     4.89,
     4.97,
-    4.98
+    4.98,
+    5.03
    ],
-   "mkt_time": "12/18 2:59 PM ET",
+   "mkt_time": "12/21 9:36 AM ET",
    "label": "10Y"
   },
   {
    "symbol": "BTC-USD",
-   "price": 45606.92,
-   "chg_pct": -0.7,
-   "prev_close": 45696.64,
+   "price": 44808.08,
+   "chg_pct": -2.88,
+   "prev_close": 44772.54,
    "spark": [
-    45696.64,
-    44234.39,
-    43988.54,
     44772.54,
-    45606.92
+    45702.83,
+    47046.84,
+    46406.33,
+    44808.08
    ],
-   "mkt_time": "12/18 4:21 PM ET",
+   "mkt_time": "12/21 9:51 AM ET",
    "label": "BTC"
   },
   {
    "symbol": "GC=F",
-   "price": 3671.0,
-   "chg_pct": -1.7,
-   "prev_close": 3689.6,
+   "price": 3647.1,
+   "chg_pct": -0.84,
+   "prev_close": 3638.8,
    "spark": [
-    3689.6,
-    3738.1,
     3638.8,
     3734.6,
-    3671.0
+    3677.9,
+    3647.1
    ],
-   "mkt_time": "12/18 4:11 PM ET",
+   "mkt_time": "12/21 9:41 AM ET",
    "label": "GOLD"
   },
   {
    "symbol": "CL=F",
-   "price": 81.0,
-   "chg_pct": 0.11,
-   "prev_close": 77.52,
+   "price": 81.64,
+   "chg_pct": 1.18,
+   "prev_close": 78.34,
    "spark": [
-    77.52,
-    76.08,
     78.34,
     81.51,
-    81.0
+    81.25,
+    81.64
    ],
-   "mkt_time": "12/18 4:11 PM ET",
+   "mkt_time": "12/21 9:41 AM ET",
    "label": "OIL"
   }
  ],
  "watch": [
   {
    "symbol": "SPY",
-   "price": 727.39,
-   "chg_pct": 1.48,
-   "prev_close": 705.29,
+   "price": 730.3,
+   "chg_pct": 0.41,
+   "prev_close": 697.43,
    "spark": [
-    697.43,
     688.57,
     696.15,
     719.14,
-    727.39
+    727.39,
+    730.3
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:51 AM ET"
   },
   {
    "symbol": "QQQ",
-   "price": 677.9,
-   "chg_pct": 1.57,
-   "prev_close": 640.57,
+   "price": 675.51,
+   "chg_pct": -0.18,
+   "prev_close": 631.8,
    "spark": [
-    631.8,
     626.53,
     638.94,
     667.39,
-    677.9
+    677.9,
+    675.51
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:51 AM ET"
   },
   {
    "symbol": "DIA",
-   "price": 495.51,
-   "chg_pct": 1.31,
-   "prev_close": 490.21,
+   "price": 496.83,
+   "chg_pct": 0.3,
+   "prev_close": 485.31,
    "spark": [
-    485.31,
     477.56,
     479.43,
     490.23,
-    495.51
+    495.34,
+    496.83
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:51 AM ET"
   },
   {
    "symbol": "IWM",
-   "price": 266.8,
-   "chg_pct": 0.71,
-   "prev_close": 263.25,
+   "price": 267.31,
+   "chg_pct": 0.19,
+   "prev_close": 260.92,
    "spark": [
-    260.92,
     256.57,
     258.54,
     264.92,
-    266.8
+    266.81,
+    267.32
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:51 AM ET"
   },
   {
    "symbol": "NVDA",
-   "price": 141.22,
-   "chg_pct": 2.5,
-   "prev_close": 127.53,
+   "price": 141.48,
+   "chg_pct": 0.18,
+   "prev_close": 123.62,
    "spark": [
-    123.62,
     119.22,
     123.28,
     137.77,
-    141.22
+    141.22,
+    141.48
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:51 AM ET"
   },
   {
    "symbol": "AAPL",
-   "price": 337.76,
-   "chg_pct": 2.75,
-   "prev_close": 338.65,
+   "price": 339.89,
+   "chg_pct": 0.63,
+   "prev_close": 332.67,
    "spark": [
-    332.67,
     327.68,
     326.57,
     328.73,
-    337.76
+    337.76,
+    339.89
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:51 AM ET"
   },
   {
    "symbol": "MSFT",
-   "price": 452.15,
-   "chg_pct": 2.95,
-   "prev_close": 439.91,
+   "price": 461.4,
+   "chg_pct": 2.05,
+   "prev_close": 428.19,
    "spark": [
-    428.19,
     422.28,
     422.29,
     439.2,
-    452.15
+    452.15,
+    461.4
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:51 AM ET"
   },
   {
    "symbol": "META",
-   "price": 712.46,
-   "chg_pct": 1.23,
-   "prev_close": 687.34,
+   "price": 728.2,
+   "chg_pct": 2.21,
+   "prev_close": 659.14,
    "spark": [
-    659.14,
     657.72,
     677.91,
     703.8,
-    712.46
+    712.46,
+    728.2
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:51 AM ET"
   },
   {
    "symbol": "AMZN",
-   "price": 264.38,
-   "chg_pct": 1.91,
-   "prev_close": 252.39,
+   "price": 268.55,
+   "chg_pct": 1.58,
+   "prev_close": 253.28,
    "spark": [
-    253.28,
     250.87,
     250.29,
     259.43,
-    264.38
+    264.38,
+    268.55
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:51 AM ET"
   },
   {
    "symbol": "GOOGL",
-   "price": 282.49,
-   "chg_pct": 0.92,
-   "prev_close": 268.85,
+   "price": 293.05,
+   "chg_pct": 3.74,
+   "prev_close": 266.59,
    "spark": [
-    266.59,
     262.57,
     266.0,
     279.92,
-    282.49
+    282.49,
+    293.05
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:52 AM ET"
   },
   {
    "symbol": "TSLA",
-   "price": 393.33,
-   "chg_pct": 4.6,
-   "prev_close": 349.17,
+   "price": 396.37,
+   "chg_pct": 0.77,
+   "prev_close": 362.57,
    "spark": [
-    362.57,
     366.18,
     363.56,
     376.03,
-    393.33
+    393.33,
+    396.36
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:52 AM ET"
   },
   {
    "symbol": "AMD",
-   "price": 512.84,
-   "chg_pct": 1.12,
-   "prev_close": 420.28,
+   "price": 501.75,
+   "chg_pct": -2.16,
+   "prev_close": 408.5,
    "spark": [
-    408.5,
     415.79,
     454.45,
     507.18,
-    512.84
+    512.84,
+    501.74
    ],
-   "mkt_time": "12/18 4:00 PM ET"
+   "mkt_time": "12/21 9:52 AM ET"
   }
  ],
  "news": [
   {
-   "headline": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
-   "source": "Yahoo Finance",
-   "time": "9:13 AM",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5"
+   "headline": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap",
+   "source": "Bloomberg.com",
+   "time": "9:35 AM",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5"
   },
   {
-   "headline": "Stock Market Today: Dow, S&P 500 and Nasdaq head for best 3-day winning streak since April 2025; Micron slides",
-   "source": "MarketWatch",
-   "time": "2:58 PM",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5"
-  },
-  {
-   "headline": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
-   "source": "CNBC",
-   "time": "4:17 PM",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5"
-  },
-  {
-   "headline": "Prediction: Vertex Pharmaceuticals Stock Will Be Worth This Much in 1 Year (Hint: The FDA Delay Doesn't Change Much)",
+   "headline": "Berkshire Hathaway Stock Fell Less Than the Nasdaq in Every Correction Since 1992. History Says It Usually Lags the Rebound.",
    "source": "The Motley Fool",
-   "time": "3:57 PM",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYlZ2blVPaURwRE5LRXpiM2IxRFpBaFIxNEFQamFqc04tTS1zLTRwbUZwY25pQjVXMkw1ZzBLZHR4akNlYUVLY3U4VnlrdHlzemotNTZ5V0R2NUlVSG00MnRabjlIRlhndHFUYVlJaUc0ZXUzT1paMW9EazZRX2NZVWFLMkRfdVJyeWpCNUtGbGNtbVdKRzdJMXUtN0FLeGloODJQeTlzS3Y1ZHpkci04U2ZwQVdvSk5aQWFaRFZXdmhGYzJmcmtoSTBrTmc4RXRxOEZuQ3NPTFdkMndqamsxVW9lUkNKLWZVSmc?oc=5"
+   "time": "9:33 AM",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcTM4cXpWSENqb2l5UkdGN1ZtZ2dKZG1IMDdCT2c3V2o3alBSNUxZeVlNelRnZk1qYkhUZ2lzeGplWm5rWWJZY2owdzVpVVBwTzhoekRMaXVFSDVsMTB6MjRzWkVqRVZXamtZZTRta0d1YVJqTnktRERZTWV5eG9TM080YnlIN3JOVDdMMjU1aDVnSldKeXhQN1RIOEdwZjVVWFJhMEd1dHFYUXhPU19nYUVUc212aWhlRXItVVdQWDBQVzFndVpJdGNZRktuZGMtZF9TTVRoSGRIWjJ1My1xdy0wUVdIR0dibFNhTkwwcVBtTElWak5uRg?oc=5"
   },
   {
-   "headline": "BlackBerry stock just set a 5-year high that has nothing to do with smartphones",
+   "headline": "Micron Stock (MU) Is Rebounding in Overnight Trading Following a 6% Drop. Here\u2019s What Analysts Expect After Q1",
    "source": "Yahoo Finance",
-   "time": "3:46 PM",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORjk3TkExNzVsaTBjcVZ2SDBFN1BBY0NCdnNHaFIwLVlwVFZ2WGZaUVFUU2JJV1RSYkRvbmRudDNTQWtsVFNnUXJnRkZSdjVidElKaUpXZEJJWkpGLVZBMHVWeFI2a0VsWHVkQ1dfTmdTQ2V0VEJ2SE9ndkxMb3h2RkFHV2RIUG1pOXJySlp4dkVZSzU5OEdKdUJ2TmxxMnRjb2poZzUwVzk1SFRzdkcxcEZhSEpnSHZyV3FaNElLSkJmS0dGbjdFSFNqRGVKVlF6eVE?oc=5"
+   "time": "9:15 AM",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUGVNdXdCZEZXZ09EZFFUYkxzODM0VGlYbWxVNk1GUTZmaG9xWWJSeTJWbmN0Y3MtTHRLT255alliMGF1d3lpaGpWT2EtRXBoU3gxNG5YcDlJamsxRkw4OUNfR3ZKN2FsZ3RDY0hxdFItemlRZjZ3VzBVamwyS080MTVQa0RJYk1lM3hyQVJrQ0QzRXFjbk5Xa3I1MTc0M2dCSTNv?oc=5"
   },
   {
-   "headline": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
-   "source": "The New York Times",
-   "time": "11:34 AM",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5"
+   "headline": "Markets Brief: 2027 Outlook Highlights from Vanguard, Capital Group, and BlackRock",
+   "source": "Morningstar",
+   "time": "2:00 AM",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdnpWa2IwTTU2bi1FY05VZXlQQWg0azA3WDZldUVXTVMzcDVUNkpsbndSUTZFMTczN0lOZXplV1FZUHMtQVJ0ZmJTZHVBMFlWY3h0YWZhT2pnc1o4UEFxOU41QV9ZdjZjOUo5cTEzZm9kYmthV3M0NWUwRWl6aEVWcWdnTU56Y2llZEEyd2FuR0V0VkRWSFNqNzRxQW9EYmFYcEtwUFA1SzBUZGJpelgwd1dRSlpmQjZBcWdHcQ?oc=5"
   },
   {
-   "headline": "These 4 technical signals point to a tough start to 2027 for the stock market",
+   "headline": "Stocks post gains as investors weigh AI, inflation risks",
+   "source": "Reuters",
+   "time": "7:36 AM",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
+  },
+  {
+   "headline": "Vikings Week 15 Stock Market Report",
+   "source": "Daily Norseman",
+   "time": "2:20 AM",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGpwc2g1Y0JYQTY4N2JZV3BOWTY2cmRLMG0yYkpxVlVWQXR1RDcwdmpTaXBHaWV2TTZfZmxfVWVmaUFKX1hqTl9UNlIyRkpvcVAyUHVyVHgxSHRvMFRsSWpNeUpDNGYtUDVsY0tRMkE1SFg5SFBvUWRlb1lBamRGM0FHUWtUVXlrUFV1UmZkSV9kRDBIemlHMHFpcTMzWGV1?oc=5"
+  },
+  {
+   "headline": "The Best Of 2026: This Was The Year's Top 'Stock Of The Day' Pick",
+   "source": "Investor's Business Daily",
+   "time": "7:24 AM",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52WE5ISl9MZDFoelh6ZWRfOGVsZGhFa1BrRHl5MDFYN2kxb2pFMUxpYlBaa3RkNWRvRUtGMkZDTEFIRWVTQ2ZUVHZkaVdleTFteEJWWFAxbXpKRHBYQ3NobFJoaXhsZw?oc=5"
+  },
+  {
+   "headline": "Are bonds finally poised to steal the stock market\u2019s thunder? Here\u2019s what history tells us",
+   "source": "New York Post",
+   "time": "6:00 AM",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbHVTYXRfRHB3ZGhuUGw4TU12VFpmbk1jQXBvcldFWHNiM21wRG5wZGRrcU9wVnJ5dHo3VHF3SXNIenc2TWh5TXVESWRIa2FUTGM1YWxoTGQ5cTVWZ2IzVmE4Tld3UVY1UTBlUmlpaUJqd1JROHlOSG9EOWN6T1Z3TDVKWV8wS1A5NWFMM0FTNXVjR2I4aW5CNnVCOS1fMkZCWDhXWm5tV1ROMDBTbER2QVU2ejFvS0lsY0hmVnRVR25qSFRfNnc?oc=5"
+  },
+  {
+   "headline": "This Week\u2019s Stock Market Rally May Not Last For Very Long",
+   "source": "Seeking Alpha",
+   "time": "10:00 AM",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjY4YWpzalFIRHhLaUxYVXhJNkJDTWtWQi1taVhMd19qcVhoVEFlNnh4aVQ1MF9rb0hHYVNiQjdNQWtmSU5vb0F3TS1CMHhsQVZPWWVKVDgya05FQWxVY0RUVUdKTDVLeWtSVUNXUUE5aThhX2lpX2ZBWGhnQnRIcEhNc1QwcHV5cEd1b2llUENoWUoxZXUxWm9CUFI?oc=5"
+  },
+  {
+   "headline": "The chief strategist at a $64 billion firm shares 4 trades to defend against looming rate hikes",
    "source": "Business Insider",
    "time": "5:15 AM",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlY3SUJHTUNhWmoxX2p3Wl9LSXJlS0pkNEhIb1F4Q1RqM1Y4c2JYeEo3RkRtZjdSS3Z1bFJrNjFxYnlzU2NZLVRFbzdTTmRMejdCcllRTWNwWHRVSnNkNnhNdW8xa1MxNmxIOXlNbHE4X2owOVduX0hwN05BZmNMZ3VfWjJNZktUYW05M0hvN1dmYjVkaElQR2oybGlCU2VQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZjdoQ0tTcFlpZUw1SkJ3NnNlZnEzaHFtMVhBemJQdmFHazQ4Z3Z6MzRRYUUzeS1uNnpZVDNOMndJMGVsWlJsa0ZSTHVtTy1QV3duTVlsSkFJUDh4eVVtM0J0aThuTW1WaFp2UnB6Nmg5TDlXMnVrdWJGbnJ1bGtKS0p6RlRFcjg3N25Qcm1NcE80M2NkMDlZZ0x3UXc3empsZGdj?oc=5"
   },
   {
-   "headline": "3 Worrying Signs For Stock Market Bulls",
-   "source": "Seeking Alpha",
-   "time": "1:23 PM",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUS05NGZaQzVocEpPUS1rak05UG1TM0NfajhmdzYzMHFfakZRaEZQaVc3d2Zjb0dWTVpTWmF5cU9DcFBoSFRHSnpCTTltbFJJdGpCWnlhX2ZQT0ZncHhBZHFXTzV2Si11eW5CVTNYWS1xdzBKcU5sTm5ORGdhVnM0UGNsYjFJUHM?oc=5"
-  },
-  {
-   "headline": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts",
+   "headline": "If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
    "source": "The Motley Fool",
-   "time": "2:05 PM",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0JqN2steU1ITkVzci1EXzVGT0dFdjQ3bVlXN2g2WGlSZm85Qm5YMXEzTmtSdGIwUXJUQ1IwWjlzb0RpYVRnSmlYQjV1OGVHdW9fb3VuS3hRYUpIS0E1U2xxV1lsbVRLcGZFN3I2ZmhQQTZFOF9hWDUtS2N4VDRJSkFlOHlYXzFLWXFrQWtBdkdsbmM1M05JOU5UU2wtS2xibmFuR0ZB?oc=5"
+   "time": "5:43 PM",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZHVPZWJUSmdwNkhxaTN6SlhFeUZLcVdiZ1NNeHVGSDk2VGZULWJJdG03cEt1b3BLcXE2N1AzMTJlR251N3kwUEZmbXlGZGFHMjdrb0I1R0JXTGxoYTVMU2NRdnJOVHZMWVpVaHl3WVJOU1hjSmdncVdxajB6TTBPWVUweDNnNmlTY1hybFRFY2RVVm1vM3A2VGs5YmxkLTdjVEYxQUJZTzJNdFloX18zOThNdWVRdVRiZ2J3dFUwcno5MVJMOXJHM0tsZUlqWEdOYU9RRUhoYTA?oc=5"
   },
   {
-   "headline": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
-   "source": "The Motley Fool",
-   "time": "4:12 PM",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPakJJMWFuVDgzdHBSMTN2Z1Bxb2FsTHF6WmVTc0hYbkV6ekcyTXl4MEVsQVAzQU0xclR5S3JYRlJfeHNEQWFROFNoWmFaeElyRHptUEdFV3BPUVZuRi1XNU0tLVNVdFhHZHBlS0JGdkJRc25FQ1Z3R1AxeU5NWmpOVHlkVWhPSFdWc3pPdzBTbmxLYzJJMUd4eDk1ZDY1MlY0MkVOM0JkX3lOTGxhRUdxdmFGbTRlMHg1WnpCTTFybTZJd3ZKc0NlUV8tZk0?oc=5"
+   "headline": "Dow Jones Futures Rise, Add To Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "source": "Investor's Business Daily",
+   "time": "8:08 AM",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5"
   },
   {
-   "headline": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report",
-   "source": "Yahoo Finance",
-   "time": "1:13 PM",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSDFBT3NZSnR0WHVMcHhyM2treXhmXzNkMGlZYlh0TjY5N2ZIMllBRTNVZGpaa0cyYkN4eDQyWHNlbTAzcnNKUXNYMWo3Wng2OERqdlZNUmIxR3lPZ3FVT2lkQjJqUUh5b3JJcUp1bW5PeUg1S3YxUW1kZVJJbkNwT2hFd0JvVXFZYUFVOTVFZGVDVVp0aThkMFFqT0JuVzhWUkdneTlIZy1hY1MzdzZXdWpwdUhyNEQ5c0ZSbVozemNaZHg1Q0U3SlRwU2s2R1Z6empRUWpxZTFCMGFLQmFncDdobGhhTkgtWlRNYw?oc=5"
+   "headline": "The Stock Market Is Doing Something Right Now That Hasn't Been Witnessed in 85 Years, and History Says a Big Move Is Imminent",
+   "source": "Nasdaq",
+   "time": "4:24 AM",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcHByQVZXUDZlc1JSLW1sXzRmOWd1MWcyWW0wUlFxZHFkTnJHcUZBR3VSbGh5MUdweVo0SnEwMHBENUF4eV8wSy02eGdoQ1VaSXZuNDQtblVFdFNKZTk3QlJyTFJiNkVFblN2YTNzVFJRajJhNXFDQUFHQlBRMWlTNzhEZnd4SVRoal9RaWZuV3U4UFFDT0thUWZTaElQYkhzWWtUcEdKU1c0OWFwQVpVNE9TbDVYTUZabjZaWnFR?oc=5"
   },
   {
-   "headline": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-   "source": "CNBC",
-   "time": "9:55 AM",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYVRDSHdjYk42Q3hlR0EtZ2RPa1J3U2J2cnlCbmJ4OGE5b1hXdFphWkVuS1UzeEgzM0luaTB4SWdpM3pRN211bmRrUURZV3JlWjhiYWxCVEpLYnhfbmd3WnJqNkM2NHNycXJxNVpJR3R2WWhfaUtYQkVfcDk0SWoyWEQyTXZVNWljS1E5X0wtem0yS3YxYzhSN2pvUXRGWnlUcEl3aDBYaGVubmRhX3kyXzcybFlrS0UydWJ4dFJ6cG45aUdS0gHKAUFVX3lxTE1ZSmxPT1JBQ0lfZk5wajlJMlg3eDBHb1pHem1oQk9kTGMyT1dpMXJlbkgyU1hxUDdXU2hSdVdtY2hWaGxETU5IQ29TczR6V1lxSS1vVXRDR21vYUhlSUxBdnluczlydUVNVzYtVkJ2NmVBbGlwNHVsQm1qVmttdVhlNmc2RWVEa1hKRmNuSHluSFZXSDFpYXUwUjNJbjlEQ3F5b1ZCcEdFc3NKd21pV3o4X3Q0c2UzdlQ3cndPamlIVklialo0R0FndFE?oc=5"
-  },
-  {
-   "headline": "Two Baldwin High School teams advance to Junior Achievement\u2019s regional Stock Market Challenge",
-   "source": "Herald Community Newspapers",
-   "time": "11:11 AM",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUVUeTNwcmFHZFVFdFI4WVltWEpIZ2Z5X04zMi1OWmJacTlPT1BjaVRWMjliajJ1OGVjYWpIYUNKa0VYeWJ6d0hLS012OUowQ0NoY28tVnU3WlpmbGFMaE5IY2UzRnR1UWFZRW5DWG1lSUJ2Q2haOTh0LVJCOHJRTzZYT0pLYVNKVTdmRzljb2g5dmNfWVBYdmd1WS1VY1NqenNDT3dRSUtneVpI?oc=5"
-  },
-  {
-   "headline": "Warren Buffett was worth billions, but let the stock market pick his McDonald\u2019s breakfast every morning",
-   "source": "TheStreet",
-   "time": "9:47 AM",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNlBrVHB3bHFndDBJanJyQUNaWk12TW1CcHFqNXpGXy1NN2FtQUNUT1ZwSjU3dVdaV3dmOWo3M0dQU3JUQy03Z2NnUkhCa2lFVXBYSDBOVW10TTFKTm83OFBlRUpSVlJlX0JoY3V4cjVzSl9sOE9JcThQNzZxWmZUaXBiVDZRY0t0NWROQmRPLW5sOXVwNTBtbkZNdHkzZUZfZnJERHE1QjBXc2RQWjlGdVRtd3ZyVWIyR1hkT2dsdWp1TGF5MVZVMUF0UUxGRUkybF9J?oc=5"
+   "headline": "Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag",
+   "source": "Reuters",
+   "time": "5:37 AM",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5"
   }
  ],
  "disclaimer": "Delayed quotes for ambient use only. Not investment advice."
